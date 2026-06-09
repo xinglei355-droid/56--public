@@ -1,0 +1,13 @@
+{
+    "manage-uploads": "Quản Lý Tải Lên",
+    "upload-file": "Tải Lên Tệp",
+    "filename": "Tên Tệp",
+    "usage": "Bài Đăng Sử Dụng",
+    "orphaned": "Đơn độc",
+    "size/filecount": "Kích cỡ/ Số tệp",
+    "confirm-delete": "Bạn có chắc muốn xóa tệp này không?",
+    "filecount": "%1 tệp",
+    "new-folder": "Thư Mục Mới",
+    "name-new-folder": "Nhập tên cho thư mục mới",
+    "unsafe-file-warning": "Warning: Do not upload files that you do not trust. Files with certain extensions will be downloaded as attachments to prevent XSS attacks, but it is still possible for malicious files to cause harm if opened on your computer."
+}
